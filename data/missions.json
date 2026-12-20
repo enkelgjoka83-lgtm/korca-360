@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "missions": [
+    {
+      "id": "zemra-e-korces",
+      "title": { "sq": "Zemra e Korçës", "en": "The Heart of Korçë" },
+      "description": { "sq": "Zbulo pesë monumentet e para të qendrës historike të Korçës.", "en": "Discover the first five monuments of Korçë's historic centre." },
+      "monument_ids": ["katedralja-ngjallja", "mesonjetorja", "luftetari-kombetar", "xhamia-mirahorit", "pazari-vjeter"],
+      "xp_reward": 250
+    },
+    {
+      "id": "gjurmet-e-arsimit",
+      "title": { "sq": "Në gjurmët e arsimit shqiptar", "en": "On the Trail of Albanian Education" },
+      "description": { "sq": "Zbulo objektet që lidhen me historinë e arsimit në Korçë.", "en": "Discover the places linked to the history of education in Korçë." },
+      "monument_ids": ["mesonjetorja", "shkolla-e-pare-e-vajzave", "liceu-kombetar", "biblioteka-thimi-mitko"],
+      "xp_reward": 250
+    },
+    {
+      "id": "korca-e-dikurshme",
+      "title": { "sq": "Korça e dikurshme", "en": "Old Korçë" },
+      "description": { "sq": "Eksploro zonën historike të qytetit.", "en": "Explore the historic quarter of the city." },
+      "monument_ids": ["pazari-vjeter", "xhamia-mirahorit", "kulla-e-sahatit"],
+      "xp_reward": 250
+    }
+  ]
+}

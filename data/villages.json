@@ -1,0 +1,814 @@
+{
+  "notice": "Tourist villages around Korçë. Coordinates from the English Wikipedia article of each village (Wikidata). Texts are short paraphrases of the cited Wikipedia articles (CC BY-SA 4.0); 'products' only where an article names them. Checked 2026-12-19. Spots: the owner's 12 points (Fshatrat_Korce_Google_Embed.html), each with its coordinate source; OSM/Wikipedia ones re-checked 2026-12-19 (within 4 m). Street View coverage is not guaranteed at each spot: Google shows the nearest panorama within 100 m. Start panoramas and monuments: the owner's integration file (verified 2026-12-19); monuments without coordinates are listed as pending and never trigger; Street View reachability of each monument is unverified.",
+  "villages": [
+    {
+      "id": "mborje",
+      "name": {
+        "sq": "Mborja",
+        "en": "Mborje"
+      },
+      "lat": 40.60333333,
+      "lng": 20.80305556,
+      "km": 2.5,
+      "about": {
+        "sq": "Lagje-fshat në juglindje të Korçës. Këtu ndodhet Kisha e Ristozit, e ndërtuar më 1389, një nga objektet më të hershme të kultit në Ballkan, si dhe vendbanimi historik i Kalasë së Mborjes.",
+        "en": "A south-eastern suburb of Korçë. It has the Church of the Holy Resurrection (Kisha e Ristozit), built in 1389, one of the oldest places of worship in the Balkans, and the historic settlement of Mborje Castle."
+      },
+      "products": null,
+      "sources": [
+        {
+          "title": "Wikipedia (sq): Mborja",
+          "url": "https://sq.wikipedia.org/wiki/Mborja",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia (en): Mborje",
+          "url": "https://en.wikipedia.org/wiki/Mborje",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "spots": [
+        {
+          "id": "mborje-start",
+          "name": {
+            "sq": "Pika e nisjes · Mborja",
+            "en": "Starting point · Mborje"
+          },
+          "lat": 40.60617335847662,
+          "lng": 20.80108128418399,
+          "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h4as1K9AghCR-uVaU0eaUw&viewpoint=40.60617335847662%2C20.80108128418399&heading=0",
+          "embed": "https://www.google.com/maps/embed?pb=!4v1797707276425!6m8!1m7!1sh4as1K9AghCR-uVaU0eaUw!2m2!1d40.60617335847662!2d20.80108128418399!3f0!4f0!5f0.4000000000000002",
+          "heading": 0
+        },
+        {
+          "id": "mborje-ristozi",
+          "name": {
+            "sq": "Kisha e Ristozit",
+            "en": "Holy Resurrection Church (Ristozi)"
+          },
+          "lat": 40.6058,
+          "lng": 20.8046,
+          "source": "https://en.wikipedia.org/wiki/Holy_Resurrection_Church,_Mborje"
+        }
+      ],
+      "start": {
+        "lat": 40.60617335847662,
+        "lng": 20.80108128418399,
+        "pano": "h4as1K9AghCR-uVaU0eaUw",
+        "heading": 0,
+        "description": "Rrugë pranë pikës qendrore të fshatit.",
+        "date": "2026-04",
+        "provider": "Google Street View",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797707276425!6m8!1m7!1sh4as1K9AghCR-uVaU0eaUw!2m2!1d40.60617335847662!2d20.80108128418399!3f0!4f0!5f0.4000000000000002",
+        "directUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=h4as1K9AghCR-uVaU0eaUw&viewpoint=40.60617335847662%2C20.80108128418399&heading=0"
+      },
+      "monuments": [
+        {
+          "id": "mborje-ristozi",
+          "name": {
+            "sq": "Kisha e Ristozit",
+            "en": "Kisha e Ristozit"
+          },
+          "lat": 40.6058,
+          "lng": 20.8046,
+          "category": "monument",
+          "description": {
+            "sq": "Monument i arkitekturës mesjetare.",
+            "en": "Monument of medieval architecture."
+          },
+          "coordinateSource": "https://en.wikipedia.org/wiki/Holy_Resurrection_Church,_Mborje",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "mborje-kalaja",
+          "name": {
+            "sq": "Kalaja e Mborjes / Gërmadhat e Gurit të Qytetit",
+            "en": "Kalaja e Mborjes / Gërmadhat e Gurit të Qytetit"
+          },
+          "lat": 40.60149,
+          "lng": 20.81164,
+          "category": "monument",
+          "description": {
+            "sq": "Vend arkeologjik në shpatin e Moravës. Mos premto navigim deri në objekt; kërkon kontroll të mbulimit.",
+            "en": "Archaeological site on the slope of Morava. Street View may not reach it."
+          },
+          "coordinateSource": "https://mapcarta.com/N11710856344",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "none",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "boboshtice",
+      "name": {
+        "sq": "Boboshtica",
+        "en": "Boboshticë"
+      },
+      "lat": 40.55416667,
+      "lng": 20.76444444,
+      "km": 7.3,
+      "about": {
+        "sq": "Fshat në jug të Korçës, vendlindja e shkrimtarit Viktor Eftimiu. Ruhen kishat e hershme të Shën Marisë, Shën Gjon Pagëzorit dhe Shën Dhimitrit, mbetje nga 13 kisha dhe 3 manastire që kishte fshati.",
+        "en": "A village south of Korçë, birthplace of the writer Victor Eftimiu. Its early churches of St Mary, St John the Baptist and St Demetrius survive from the 13 churches and 3 monasteries the village once had."
+      },
+      "products": {
+        "sq": "Raki mani — fshati ka shumë pemë mani shekullore dhe ruan traditën e rakisë prej këtij fruti.",
+        "en": "Mulberry raki — the village has many centuries-old mulberry trees and keeps the tradition of raki made from this fruit."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia (sq): Boboshtica",
+          "url": "https://sq.wikipedia.org/wiki/Boboshtica",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia (en): Boboshticë",
+          "url": "https://en.wikipedia.org/wiki/Boboshtic%C3%AB",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "spots": [
+        {
+          "id": "boboshtice-start",
+          "name": {
+            "sq": "Pika e nisjes · Boboshtica",
+            "en": "Starting point · Boboshticë"
+          },
+          "lat": 40.55337948337394,
+          "lng": 20.76480381166107,
+          "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gEsYLyAF5KWM9VSsR8C6RA&viewpoint=40.55337948337394%2C20.76480381166107&heading=0",
+          "embed": "https://www.google.com/maps/embed?pb=!4v1797707277369!6m8!1m7!1sgEsYLyAF5KWM9VSsR8C6RA!2m2!1d40.55337948337394!2d20.76480381166107!3f0!4f0!5f0.4000000000000002",
+          "heading": 0
+        }
+      ],
+      "start": {
+        "lat": 40.55337948337394,
+        "lng": 20.76480381166107,
+        "pano": "gEsYLyAF5KWM9VSsR8C6RA",
+        "heading": 0,
+        "description": "Rrugë pranë pikës qendrore të fshatit.",
+        "date": "2026-03",
+        "provider": "Google Street View",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797707277369!6m8!1m7!1sgEsYLyAF5KWM9VSsR8C6RA!2m2!1d40.55337948337394!2d20.76480381166107!3f0!4f0!5f0.4000000000000002",
+        "directUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gEsYLyAF5KWM9VSsR8C6RA&viewpoint=40.55337948337394%2C20.76480381166107&heading=0"
+      },
+      "monuments": [
+        {
+          "id": "boboshtice-mitri",
+          "name": {
+            "sq": "Kisha e Shën Mitrit",
+            "en": "Kisha e Shën Mitrit"
+          },
+          "lat": 40.5569,
+          "lng": 20.7592,
+          "category": "monument",
+          "description": {
+            "sq": "Kishë historike; koordinatat orientuese nga burimi hartografik.",
+            "en": "Historic church; approximate coordinates from the map source."
+          },
+          "coordinateSource": "https://en.wikipedia.org/wiki/St._Demetrius%27_Church,_Boboshtic%C3%AB",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "none",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "boboshtice-jovani",
+          "name": {
+            "sq": "Kisha e Shën Jovanit",
+            "en": "Kisha e Shën Jovanit"
+          },
+          "lat": 40.5559,
+          "lng": 20.76028,
+          "category": "monument",
+          "description": {
+            "sq": "Kishë historike ortodokse.",
+            "en": "Historic Orthodox church."
+          },
+          "coordinateSource": "https://mapcarta.com/W1259655576",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "none",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "boboshtice-kuneshka",
+          "name": {
+            "sq": "Banesa e Ilo Kuneshkës",
+            "en": "Banesa e Ilo Kuneshkës"
+          },
+          "lat": null,
+          "lng": null,
+          "category": "monument",
+          "description": {
+            "sq": "Banesë historike e regjistruar; koordinatat duhen konfirmuar para sinjalizimit.",
+            "en": "Registered historic house; its coordinates must be confirmed before any alert."
+          },
+          "coordinateSource": null,
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": null,
+          "exitRadiusM": null,
+          "coordinatesStatus": "pending",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": false,
+          "streetView": "unknown",
+          "view": null,
+          "streetViewChecked": null
+        }
+      ]
+    },
+    {
+      "id": "dardhe",
+      "name": {
+        "sq": "Dardha",
+        "en": "Dardhë"
+      },
+      "lat": 40.51861111,
+      "lng": 20.82694444,
+      "km": 11.8,
+      "about": {
+        "sq": "Fshat malor, zonë e njohur skijimi në Shqipëri që nga vitet 1920. Më 2012 te Bigell Ski Resort pranë Dardhës u hap teleferiku i parë i skive në Shqipëri. Sot është destinacion i turizmit të brendshëm.",
+        "en": "A mountain village, a well-known Albanian ski area since the 1920s. In 2012 the first ski tow in Albania opened at the Bigell Ski Resort near Dardhë. Today it is a destination for domestic tourism."
+      },
+      "products": null,
+      "sources": [
+        {
+          "title": "Wikipedia (en): Dardhë",
+          "url": "https://en.wikipedia.org/wiki/Dardh%C3%AB",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "spots": [
+        {
+          "id": "dardhe-start",
+          "name": {
+            "sq": "Pika e nisjes · Dardha",
+            "en": "Starting point · Dardhë"
+          },
+          "lat": 40.5186527795816,
+          "lng": 20.82702709256139,
+          "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6nExJCQn25qPOCkDExR7Fg&viewpoint=40.5186527795816%2C20.82702709256139&heading=0",
+          "embed": "https://www.google.com/maps/embed?pb=!4v1797707246259!6m8!1m7!1s6nExJCQn25qPOCkDExR7Fg!2m2!1d40.5186527795816!2d20.82702709256139!3f0!4f0!5f0.4000000000000002",
+          "heading": 0
+        },
+        {
+          "id": "dardhe-bigell",
+          "name": {
+            "sq": "Bigëll – zona e skive",
+            "en": "Bigëll ski area"
+          },
+          "lat": 40.5202358,
+          "lng": 20.7995351,
+          "source": "https://www.skiresort.com/en/ski-resort/bigell-dardhe/"
+        }
+      ],
+      "start": {
+        "lat": 40.5186527795816,
+        "lng": 20.82702709256139,
+        "pano": "6nExJCQn25qPOCkDExR7Fg",
+        "heading": 0,
+        "description": "Rrugë pranë qendrës historike, kishës dhe muzeut.",
+        "date": "2026-03",
+        "provider": "Google Street View",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797707246259!6m8!1m7!1s6nExJCQn25qPOCkDExR7Fg!2m2!1d40.5186527795816!2d20.82702709256139!3f0!4f0!5f0.4000000000000002",
+        "directUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=6nExJCQn25qPOCkDExR7Fg&viewpoint=40.5186527795816%2C20.82702709256139&heading=0"
+      },
+      "monuments": [
+        {
+          "id": "dardhe-shen-gjergji",
+          "name": {
+            "sq": "Kisha e Shën Gjergjit",
+            "en": "Kisha e Shën Gjergjit"
+          },
+          "lat": 40.51948,
+          "lng": 20.82705,
+          "category": "monument",
+          "description": {
+            "sq": "Kishë historike ortodokse pranë qendrës.",
+            "en": "Historic Orthodox church near the centre."
+          },
+          "coordinateSource": "https://mapcarta.com/W297047732",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "dardhe-muzeu",
+          "name": {
+            "sq": "Shkolla Shqipe / Muzeu Foto-Historik",
+            "en": "Shkolla Shqipe / Muzeu Foto-Historik"
+          },
+          "lat": 40.51919,
+          "lng": 20.82727,
+          "category": "monument",
+          "description": {
+            "sq": "Ndërtesa e ish-shkollës sot paraqet historinë nëpërmjet fotografive.",
+            "en": "The former school building now presents its history through photographs."
+          },
+          "coordinateSource": "https://mapcarta.com/W297047729",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "dardhe-ollga-paze",
+          "name": {
+            "sq": "Banesa e Ollga Paze",
+            "en": "Banesa e Ollga Paze"
+          },
+          "lat": 40.5176,
+          "lng": 20.82778,
+          "category": "monument",
+          "description": {
+            "sq": "Banesë historike; sinjalizo nga rruga publike.",
+            "en": "Historic house; seen from the public road."
+          },
+          "coordinateSource": "https://mapcarta.com/W468443138",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "nearby",
+          "view": {
+            "lat": 40.5176,
+            "lng": 20.827425,
+            "d": 30
+          },
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "dardhe-shen-pjetri",
+          "name": {
+            "sq": "Kisha e Shën Pjetrit",
+            "en": "Kisha e Shën Pjetrit"
+          },
+          "lat": 40.51326,
+          "lng": 20.82996,
+          "category": "point_of_interest",
+          "description": {
+            "sq": "Objekt kulti; statusi zyrtar si monument nuk është konfirmuar.",
+            "en": "Place of worship; its official status as a monument is not confirmed."
+          },
+          "coordinateSource": "https://mapcarta.com/N9802005717",
+          "heritageSource": null,
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "none",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "voskopoje",
+      "name": {
+        "sq": "Voskopoja",
+        "en": "Voskopojë"
+      },
+      "lat": 40.63333333,
+      "lng": 20.59027778,
+      "km": 16.2,
+      "about": {
+        "sq": "Në shekullin e 18 ishte qendra kulturore dhe tregtare e arumunëve, me shtypshkronjën e parë në Ballkanin osman jashtë Stambollit, shkolla dhe rreth 24 kisha. Sot është fshat malor dhe qendër skijimi.",
+        "en": "In the 18th century the cultural and commercial centre of the Aromanians, with the first printing house in the Ottoman Balkans outside Constantinople, schools and about 24 churches. Today a mountain village and ski resort."
+      },
+      "products": {
+        "sq": "Historikisht: blegtori, përpunim leshi, qilima e tapete, lëkurë, punime argjendi dhe bakri; gjalpë dhe djathë.",
+        "en": "Historically: livestock, wool processing, carpets, tanneries, silver and copper work; butter and cheese."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia (sq): Voskopoja",
+          "url": "https://sq.wikipedia.org/wiki/Voskopoja",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia (en): Voskopojë",
+          "url": "https://en.wikipedia.org/wiki/Voskopoj%C3%AB",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "spots": [
+        {
+          "id": "voskopoje-start",
+          "name": {
+            "sq": "Pika e nisjes · Voskopoja",
+            "en": "Starting point · Voskopojë"
+          },
+          "lat": 40.63332848519363,
+          "lng": 20.59025266103492,
+          "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oc8afE1G5aFliwXS2sg3sw&viewpoint=40.63332848519363%2C20.59025266103492&heading=0",
+          "embed": "https://www.google.com/maps/embed?pb=!4v1797707277631!6m8!1m7!1soc8afE1G5aFliwXS2sg3sw!2m2!1d40.63332848519363!2d20.59025266103492!3f0!4f0!5f0.4000000000000002",
+          "heading": 0
+        },
+        {
+          "id": "voskopoje-shen-kolli",
+          "name": {
+            "sq": "Kisha e Shën Kollit",
+            "en": "St Nicholas Church"
+          },
+          "lat": 40.63165,
+          "lng": 20.58921,
+          "source": "https://www.openstreetmap.org/way/437154941"
+        }
+      ],
+      "start": {
+        "lat": 40.63332848519363,
+        "lng": 20.59025266103492,
+        "pano": "oc8afE1G5aFliwXS2sg3sw",
+        "heading": 0,
+        "description": "Rruga Gjergj Simon Sina, pranë qendrës.",
+        "date": "2026-03",
+        "provider": "Google Street View",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797707277631!6m8!1m7!1soc8afE1G5aFliwXS2sg3sw!2m2!1d40.63332848519363!2d20.59025266103492!3f0!4f0!5f0.4000000000000002",
+        "directUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oc8afE1G5aFliwXS2sg3sw&viewpoint=40.63332848519363%2C20.59025266103492&heading=0"
+      },
+      "monuments": [
+        {
+          "id": "voskopoje-kolli",
+          "name": {
+            "sq": "Kisha e Shën Kollit",
+            "en": "Kisha e Shën Kollit"
+          },
+          "lat": 40.63165,
+          "lng": 20.58921,
+          "category": "monument",
+          "description": {
+            "sq": "Kishë e shekullit XVIII me piktura murale të David Selenicës.",
+            "en": "18th-century church with murals by David Selenica."
+          },
+          "coordinateSource": "https://mapcarta.com/W437154941",
+          "heritageSource": "https://ambasadat.gov.al/united-kingdom/monumentet-e-kultures/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "voskopoje-meria",
+          "name": {
+            "sq": "Kisha e Shën Mërisë",
+            "en": "Kisha e Shën Mërisë"
+          },
+          "lat": 40.6355,
+          "lng": 20.59148,
+          "category": "monument",
+          "description": {
+            "sq": "Bazilikë historike e njohur për arkitekturën dhe pikturat murale.",
+            "en": "Historic basilica known for its architecture and murals."
+          },
+          "coordinateSource": "https://mapcarta.com/W437154942",
+          "heritageSource": "https://ambasadat.gov.al/united-kingdom/monumentet-e-kultures/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "voskopoje-thanasi",
+          "name": {
+            "sq": "Kisha e Shën Thanasit",
+            "en": "Kisha e Shën Thanasit"
+          },
+          "lat": 40.63817,
+          "lng": 20.58999,
+          "category": "monument",
+          "description": {
+            "sq": "Kishë me piktura të vëllezërve Zografi.",
+            "en": "Church with paintings by the Zografi brothers."
+          },
+          "coordinateSource": "https://mapcarta.com/W437154940",
+          "heritageSource": "https://ambasadat.gov.al/united-kingdom/monumentet-e-kultures/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "voskopoje-mehilli",
+          "name": {
+            "sq": "Kisha e Shën Mëhillit",
+            "en": "Kisha e Shën Mëhillit"
+          },
+          "lat": 40.62904,
+          "lng": 20.58724,
+          "category": "monument",
+          "description": {
+            "sq": "Bazilikë e shekullit XVIII me afreske.",
+            "en": "18th-century basilica with frescoes."
+          },
+          "coordinateSource": "https://en.wikipedia.org/wiki/St._Michael_Church,_Moscopole",
+          "heritageSource": "https://ambasadat.gov.al/united-kingdom/monumentet-e-kultures/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "voskopoje-delliu",
+          "name": {
+            "sq": "Kisha e Shën Dëlliut / Shën Ilia",
+            "en": "Kisha e Shën Dëlliut / Shën Ilia"
+          },
+          "lat": 40.63576,
+          "lng": 20.5834,
+          "category": "monument",
+          "description": {
+            "sq": "Kishë historike kushtuar profetit Ilia.",
+            "en": "Historic church dedicated to the prophet Elijah."
+          },
+          "coordinateSource": "https://mapcarta.com/W437158167",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "voskopoje-prodhromi",
+          "name": {
+            "sq": "Manastiri i Shën Prodhromit",
+            "en": "Manastiri i Shën Prodhromit"
+          },
+          "lat": 40.64557,
+          "lng": 20.60288,
+          "category": "monument",
+          "description": {
+            "sq": "Manastir historik jashtë qendrës; kontrollo mbulimin e rrugës deri atje.",
+            "en": "Historic monastery outside the centre; Street View may not reach it."
+          },
+          "coordinateSource": "https://mapcarta.com/W226825469",
+          "heritageSource": "https://ambasadat.gov.al/united-kingdom/monumentet-e-kultures/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "vithkuq",
+      "name": {
+        "sq": "Vithkuqi",
+        "en": "Vithkuq"
+      },
+      "lat": 40.51666667,
+      "lng": 20.58333333,
+      "km": 20.2,
+      "about": {
+        "sq": "Fshat malor i njohur si vendbanim që në Mesjetë. Ka nisur të zhvillohet turizmi familjar, sidomos në verë, si vend me klimë të shkëlqyer, ashtu si Voskopoja.",
+        "en": "A mountain village known as a settlement since the Middle Ages. Family tourism has started to develop, especially in summer, as a place with an excellent climate, like Voskopojë."
+      },
+      "products": null,
+      "sources": [
+        {
+          "title": "Wikipedia (sq): Vithkuqi",
+          "url": "https://sq.wikipedia.org/wiki/Vithkuqi",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "title": "Wikipedia (en): Vithkuq",
+          "url": "https://en.wikipedia.org/wiki/Vithkuq",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "spots": [
+        {
+          "id": "vithkuq-start",
+          "name": {
+            "sq": "Pika e nisjes · Vithkuqi",
+            "en": "Starting point · Vithkuq"
+          },
+          "lat": 40.52215314034495,
+          "lng": 20.58646729953368,
+          "source": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIABIhBlxskKv-fAxohFIqb3nPMC&viewpoint=40.52215314034495%2C20.58646729953368&heading=300.9121847223034",
+          "embed": "https://www.google.com/maps/embed?pb=!4v1797707338269!6m8!1m7!1sCAoSHENJQUJJaEJseHNrS3YtZkF4b2hGSXFiM25QTUM.!2m2!1d40.52215314034495!2d20.58646729953368!3f300.9121847223034!4f0!5f0.7820865974627469",
+          "heading": 300.9121847223034
+        },
+        {
+          "id": "vithkuq-qendra",
+          "name": {
+            "sq": "Qendra e Vithkuqit",
+            "en": "Vithkuq centre"
+          },
+          "lat": 40.52458,
+          "lng": 20.58279,
+          "source": "https://mapcarta.com/13908102",
+          "view": {
+            "lat": 40.525047,
+            "lng": 20.583145
+          }
+        },
+        {
+          "id": "vithkuq-shen-pjetri",
+          "name": {
+            "sq": "Manastiri i Shën Pjetrit",
+            "en": "Monastery of St Peter"
+          },
+          "lat": 40.53123,
+          "lng": 20.59925,
+          "source": "https://www.openstreetmap.org/way/226131803"
+        }
+      ],
+      "start": {
+        "lat": 40.52215314034495,
+        "lng": 20.58646729953368,
+        "pano": "CIABIhBlxskKv-fAxohFIqb3nPMC",
+        "heading": 300.9121847223034,
+        "description": "Rrugë e mbuluar pranë njësisë administrative (rreth 90 m në vijë ajrore). Lëvizja e testuar.",
+        "date": "2025-06",
+        "provider": "Albania 360 në Google Maps",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797707338269!6m8!1m7!1sCAoSHENJQUJJaEJseHNrS3YtZkF4b2hGSXFiM25QTUM.!2m2!1d40.52215314034495!2d20.58646729953368!3f300.9121847223034!4f0!5f0.7820865974627469",
+        "directUrl": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIABIhBlxskKv-fAxohFIqb3nPMC&viewpoint=40.52215314034495%2C20.58646729953368&heading=300.9121847223034"
+      },
+      "monuments": [
+        {
+          "id": "vithkuq-pjetri-pavli",
+          "name": {
+            "sq": "Manastiri i Shën Pjetrit dhe Pavlit",
+            "en": "Manastiri i Shën Pjetrit dhe Pavlit"
+          },
+          "lat": 40.53123,
+          "lng": 20.59925,
+          "category": "monument",
+          "description": {
+            "sq": "Kompleks historik manastiror.",
+            "en": "Historic monastery complex."
+          },
+          "coordinateSource": "https://mapcarta.com/W226131803",
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "vithkuq-mehilli",
+          "name": {
+            "sq": "Kisha e Shën Mëhillit",
+            "en": "Kisha e Shën Mëhillit"
+          },
+          "lat": 40.52754,
+          "lng": 20.57817,
+          "category": "monument",
+          "description": {
+            "sq": "Monument kulture i kategorisë I.",
+            "en": "Cultural monument of category I."
+          },
+          "coordinateSource": "https://mapcarta.com/W741340380",
+          "heritageSource": "https://drtkkorce.com/wp-content/uploads/2025/08/4.-Relacion-teknik.pdf",
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "vithkuq-nikodhimi",
+          "name": {
+            "sq": "Kisha e Shën Nikodhimit",
+            "en": "Kisha e Shën Nikodhimit"
+          },
+          "lat": 40.52318,
+          "lng": 20.58758,
+          "category": "point_of_interest",
+          "description": {
+            "sq": "Kishë pranë qendrës administrative.",
+            "en": "Church near the administrative centre."
+          },
+          "coordinateSource": "https://mapcarta.com/W1187893201",
+          "heritageSource": null,
+          "triggerRadiusM": 60,
+          "exitRadiusM": 90,
+          "coordinatesStatus": "map_source_verified",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": true,
+          "streetView": "at",
+          "view": null,
+          "streetViewChecked": "2026-12-20"
+        },
+        {
+          "id": "vithkuq-meria",
+          "name": {
+            "sq": "Kisha e Shën Marisë",
+            "en": "Kisha e Shën Marisë"
+          },
+          "lat": null,
+          "lng": null,
+          "category": "monument",
+          "description": {
+            "sq": "Monument i konfirmuar; koordinatat e sakta të objektit nuk u konfirmuan. Mos aktivizo sinjalizim automatik pa kontroll.",
+            "en": "Confirmed monument; its exact coordinates are not confirmed."
+          },
+          "coordinateSource": null,
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": null,
+          "exitRadiusM": null,
+          "coordinatesStatus": "pending",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": false,
+          "streetView": "unknown",
+          "view": null,
+          "streetViewChecked": null
+        },
+        {
+          "id": "vithkuq-shtabi",
+          "name": {
+            "sq": "Banesa historike e Shtabit të Përgjithshëm",
+            "en": "Banesa historike e Shtabit të Përgjithshëm"
+          },
+          "lat": null,
+          "lng": null,
+          "category": "monument",
+          "description": {
+            "sq": "Objekt historik në listën e DRTK; vendndodhja për verifikim.",
+            "en": "Historic building on the DRTK list; its location is to be verified."
+          },
+          "coordinateSource": null,
+          "heritageSource": "https://drtkkorce.com/lista-e-monumenteve-korce/",
+          "triggerRadiusM": null,
+          "exitRadiusM": null,
+          "coordinatesStatus": "pending",
+          "streetViewReachability": "unverified",
+          "automaticTriggerEligible": false,
+          "streetView": "unknown",
+          "view": null,
+          "streetViewChecked": null
+        }
+      ]
+    }
+  ]
+}

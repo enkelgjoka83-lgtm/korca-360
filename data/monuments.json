@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "notice": "MVP dataset. Coordinates come from OpenStreetMap (centre of the mapped building/feature, ODbL). Photos are from Wikimedia Commons under the credited CC licences. All historical text is still marked needs_verification and must be confirmed by an institutional, museum, academic or archival source before public release (see docs/GIS_FEASIBILITY.md).",
+  "origin": {
+    "lat": 40.615737,
+    "lng": 20.780825,
+    "label": "Katedralja Ngjallja e Krishtit"
+  },
+  "monuments": [
+    {
+      "id": "katedralja-ngjallja",
+      "slug": "katedralja-ngjallja-e-krishtit",
+      "name": {
+        "sq": "Katedralja Ngjallja e Krishtit",
+        "en": "Resurrection of Christ Cathedral"
+      },
+      "category": "religion",
+      "latitude": 40.615737,
+      "longitude": 20.780825,
+      "year": null,
+      "description": {
+        "sq": "Katedralja ortodokse e Korçës, në zemër të qytetit, është një nga kishat ortodokse më të mëdha në Shqipëri dhe një pikë orientimi kryesore e qendrës.",
+        "en": "Korçë's Orthodox cathedral, in the heart of the city, is one of the largest Orthodox churches in Albania and a key landmark of the centre."
+      },
+      "historical_context": {
+        "sq": "U ndërtua në vitet 1990, pas rikthimit të lirisë së besimit në Shqipëri në vitin 1990, kur objektet e kultit mund të rihapeshin dhe të rindërtoheshin.",
+        "en": "It was built in the 1990s, after religious freedom was restored in Albania in 1990 and places of worship could reopen and be rebuilt."
+      },
+      "interesting_fact": {
+        "sq": "Katedralja ndodhet në pikën ku bashkohen dy bulevardet kryesore të qytetit, prandaj është pika e nisjes së eksplorimit në KORÇA 360.",
+        "en": "The cathedral stands where the city's two main boulevards meet, which is why it is the starting point of KORÇA 360."
+      },
+      "detection_radius": 70,
+      "activation_radius": 30,
+      "interaction_radius": 24,
+      "images": [
+        "images/monuments/katedralja-ngjallja.jpg"
+      ],
+      "historical_images": [],
+      "model_3d": null,
+      "audio": {
+        "sq": null,
+        "en": null
+      },
+      "related_personalities": [],
+      "related_events": [
+        "Rikthimi i lirisë së besimit (1990)"
+      ],
+      "quiz": {
+        "question": {
+          "sq": "Në cilin dekadë u ndërtua Katedralja Ngjallja e Krishtit?",
+          "en": "In which decade was the Resurrection Cathedral built?"
+        },
+        "options": {
+          "sq": [
+            "1930",
+            "1960",
+            "1990",
+            "2010"
+          ],
+          "en": [
+            "1930s",
+            "1960s",
+            "1990s",
+            "2010s"
+          ]
+        },
+        "correct_index": 2
+      },
+      "xp_reward": 100,
+      "mission_ids": [
+        "zemra-e-korces"
+      ],
+      "sources": [
+        {
+          "title": "Burim paraprak — kërkon verifikim nga Kisha Ortodokse Autoqefale / IKTK"
+        },
+        {
+          "title": "OpenStreetMap way/1165161082 (© OpenStreetMap contributors, ODbL) — koordinatat",
+          "url": "https://www.openstreetmap.org/way/1165161082"
+        }
+      ],
+      "license": "Text: KORÇA 360 project (draft)",
+      "verification_status": "needs_verification",
+      "last_verified_at": null,
+      "photo": {
+        "src": "images/monuments/katedralja-ngjallja.jpg",
+        "author": "anonymouse1",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kor%C3%A7%C3%AB%2C_Albania_-_panoramio_(4).jpg",
+        "source": "Wikimedia Commons"
+      }
+    },
+    {
+      "id": "mesonjetorja",
+      "slug": "mesonjetorja-e-pare-shqipe",
+      "name": {
+        "sq": "Mësonjëtorja e Parë Shqipe",
+        "en": "The First Albanian School"
+      },
+      "category": "education",
+      "latitude": 40.616669,
+      "longitude": 20.779827,
+      "year": "7 Mars 1887",
+      "description": {
+        "sq": "Mësonjëtorja e Parë Shqipe është një nga simbolet më të rëndësishme të arsimit dhe identitetit kombëtar shqiptar. Sot kjo ndërtesë strehon Muzeun Kombëtar të Arsimit.",
+        "en": "The First Albanian School is one of the most important symbols of Albanian education and national identity. Today the building houses the National Museum of Education."
+      },
+      "historical_context": {
+        "sq": "Më 7 mars 1887 u hap në Korçë shkolla e parë zyrtare në gjuhën shqipe, në një kohë kur mësimi në shqip ndalohej ose pengohej. Drejtori i saj i parë ishte Pandeli Sotiri.",
+        "en": "On 7 March 1887 the first official Albanian-language school opened in Korçë, at a time when teaching in Albanian was banned or obstructed. Its first director was Pandeli Sotiri."
+      },
+      "interesting_fact": {
+        "sq": "Në përkujtim të hapjes së Mësonjëtores së Parë Shqipe, data 7 Mars festohet si Dita e Mësuesit në Shqipëri.",
+        "en": "In memory of the opening of the First Albanian School, 7 March is celebrated as Teachers' Day in Albania."
+      },
+      "detection_radius": 70,
+      "activation_radius": 25,
+      "interaction_radius": 16,
+      "images": [
+        "images/monuments/mesonjetorja.jpg"
+      ],
+      "historical_images": [],
+      "model_3d": null,
+      "audio": {
+        "sq": null,
+        "en": null
+      },
+      "related_personalities": [
+        "Pandeli Sotiri"
+      ],
+      "related_events": [
+        "Hapja e Mësonjëtores (7 Mars 1887)"
+      ],
+      "quiz": {
+        "question": {
+          "sq": "Në cilin vit u hap Mësonjëtorja e Parë Shqipe?",
+          "en": "In which year did the First Albanian School open?"
+        },
+        "options": {
+          "sq": [
+            "1878",
+            "1887",
+            "1912",
+            "1920"
+          ],
+          "en": [
+            "1878",
+            "1887",
+            "1912",
+            "1920"
+          ]
+        },
+        "correct_index": 1
+      },
+      "xp_reward": 100,
+      "mission_ids": [
+        "zemra-e-korces",
+        "gjurmet-e-arsimit"
+      ],
+      "sources": [
+        {
+          "title": "Muzeu Kombëtar i Arsimit, Korçë — për verifikim"
+        },
+        {
+          "title": "OpenStreetMap way/461159519 (© OpenStreetMap contributors, ODbL) — koordinatat",
+          "url": "https://www.openstreetmap.org/way/461159519"
+        }
+      ],
+      "license": "Text: KORÇA 360 project (draft)",
+      "verification_status": "needs_verification",
+      "last_verified_at": null,
+      "photo": {
+        "src": "images/monuments/mesonjetorja.jpg",
+        "author": "ShkelzenRexha",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kor%C3%A7%C3%AB_04.jpg",
+        "source": "Wikimedia Commons"
+      }
+    },
+    {
+      "id": "luftetari-kombetar",
+      "slug": "monumenti-i-luftetarit-kombetar",
+      "name": {
+        "sq": "Monumenti i Luftëtarit Kombëtar",
+        "en": "Monument of the National Warrior"
+      },
+      "category": "monument",
+      "latitude": 40.616193,
+      "longitude": 20.780097,
+      "year": "1932",
+      "description": {
+        "sq": "Skulptura e njohur si \"Luftëtari Kombëtar\" është një nga simbolet e Korçës dhe një nga veprat e para të skulpturës monumentale shqiptare.",
+        "en": "The sculpture known as the \"National Warrior\" is one of Korçë's symbols and one of the early works of Albanian monumental sculpture."
+      },
+      "historical_context": {
+        "sq": "Monumenti është vepër e skulptorit Odhise Paskali dhe u inaugurua në vitin 1932, në përkujtim të luftëtarëve për lirinë dhe pavarësinë.",
+        "en": "The monument is the work of sculptor Odhise Paskali and was unveiled in 1932, commemorating the fighters for freedom and independence."
+      },
+      "interesting_fact": {
+        "sq": "Odhise Paskali konsiderohet një nga themeluesit e skulpturës moderne shqiptare.",
+        "en": "Odhise Paskali is considered one of the founders of modern Albanian sculpture."
+      },
+      "detection_radius": 60,
+      "activation_radius": 22,
+      "interaction_radius": 12,
+      "images": [
+        "images/monuments/luftetari-kombetar.jpg"
+      ],
+      "historical_images": [],
+      "model_3d": null,
+      "audio": {
+        "sq": null,
+        "en": null
+      },
+      "related_personalities": [
+        "Odhise Paskali"
+      ],
+      "related_events": [],
+      "quiz": {
+        "question": {
+          "sq": "Cili skulptor realizoi Monumentin e Luftëtarit Kombëtar?",
+          "en": "Which sculptor created the Monument of the National Warrior?"
+        },
+        "options": {
+          "sq": [
+            "Odhise Paskali",
+            "Gjon Mili",
+            "Kolë Idromeno",
+            "Andon Zako Çajupi"
+          ],
+          "en": [
+            "Odhise Paskali",
+            "Gjon Mili",
+            "Kolë Idromeno",
+            "Andon Zako Çajupi"
+          ]
+        },
+        "correct_index": 0
+      },
+      "xp_reward": 100,
+      "mission_ids": [
+        "zemra-e-korces",
+        "gjurmet-e-patrioteve"
+      ],
+      "sources": [
+        {
+          "title": "Burim paraprak — kërkon verifikim nga IKTK / Galeria Kombëtare e Arteve"
+        },
+        {
+          "title": "OpenStreetMap node/10837737866 (© OpenStreetMap contributors, ODbL) — koordinatat",
+          "url": "https://www.openstreetmap.org/node/10837737866"
+        }
+      ],
+      "license": "Text: KORÇA 360 project (draft)",
+      "verification_status": "needs_verification",
+      "last_verified_at": null,
+      "photo": {
+        "src": "images/monuments/luftetari-kombetar.jpg",
+        "author": "Berberi PG",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2014_Kor%C3%A7%C3%AB_%2C_Monumenti_i_Luft%C3%ABtarit_Komb%C3%ABtar_01.JPG",
+        "source": "Wikimedia Commons"
+      }
+    },
+    {
+      "id": "xhamia-mirahorit",
+      "slug": "xhamia-e-iljaz-bej-mirahorit",
+      "name": {
+        "sq": "Xhamia e Iljaz Bej Mirahorit",
+        "en": "Iljaz Bey Mirahori Mosque"
+      },
+      "category": "religion",
+      "latitude": 40.615861,
+      "longitude": 20.775411,
+      "year": "1494",
+      "description": {
+        "sq": "E njohur edhe si Xhamia e Mirahorit, është ndër ndërtesat më të vjetra të ruajtura në Korçë dhe monument kulture.",
+        "en": "Also known as the Mirahori Mosque, it is among the oldest surviving buildings in Korçë and a cultural monument."
+      },
+      "historical_context": {
+        "sq": "U ndërtua në fund të shekullit XV nga Iljaz Bej Mirahori, figurë që lidhet me zhvillimin e Korçës si qendër urbane gjatë periudhës osmane.",
+        "en": "It was built at the end of the 15th century by Iljaz Bey Mirahori, a figure associated with Korçë's development as an urban centre in the Ottoman period."
+      },
+      "interesting_fact": {
+        "sq": "Xhamia daton nga fundi i shekullit XV — më shumë se 500 vjet histori në një vend.",
+        "en": "The mosque dates from the late 15th century — more than 500 years of history in one place."
+      },
+      "detection_radius": 70,
+      "activation_radius": 25,
+      "interaction_radius": 16,
+      "images": [
+        "images/monuments/xhamia-mirahorit.jpg"
+      ],
+      "historical_images": [],
+      "model_3d": null,
+      "audio": {
+        "sq": null,
+        "en": null
+      },
+      "related_personalities": [
+        "Iljaz Bej Mirahori"
+      ],
+      "related_events": [],
+      "quiz": {
+        "question": {
+          "sq": "Në cilin shekull u ndërtua Xhamia e Iljaz Bej Mirahorit?",
+          "en": "In which century was the Iljaz Bey Mirahori Mosque built?"
+        },
+        "options": {
+          "sq": [
+            "XIII",
+            "XV",
+            "XVII",
+            "XIX"
+          ],
+          "en": [
+            "13th",
+            "15th",
+            "17th",
+            "19th"
+          ]
+        },
+        "correct_index": 1
+      },
+      "xp_reward": 100,
+      "mission_ids": [
+        "zemra-e-korces",
+        "korca-e-dikurshme"
+      ],
+      "sources": [
+        {
+          "title": "Burim paraprak — kërkon verifikim nga IKTK (lista e monumenteve të kulturës)"
+        },
+        {
+          "title": "OpenStreetMap way/197795957 (© OpenStreetMap contributors, ODbL) — koordinatat",
+          "url": "https://www.openstreetmap.org/way/197795957"
+        }
+      ],
+      "license": "Text: KORÇA 360 project (draft)",
+      "verification_status": "needs_verification",
+      "last_verified_at": null,
+      "photo": {
+        "src": "images/monuments/xhamia-mirahorit.jpg",
+        "author": "Albinfo",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mirahori_Mosque_Kor%C3%A7a.jpg",
+        "source": "Wikimedia Commons"
+      }
+    },
+    {
+      "id": "pazari-vjeter",
+      "slug": "pazari-i-vjeter",
+      "name": {
+        "sq": "Pazari i Vjetër",
+        "en": "The Old Bazaar"
+      },
+      "category": "heritage",
+      "latitude": 40.617308,
+      "longitude": 20.774914,
+      "year": null,
+      "description": {
+        "sq": "Pazari i Vjetër i Korçës është zona historike tregtare e qytetit, me rrugica me kalldrëm, dyqane artizanale dhe hane historike.",
+        "en": "Korçë's Old Bazaar is the city's historic trading quarter, with cobbled lanes, craft shops and historic inns (hans)."
+      },
+      "historical_context": {
+        "sq": "Pazari u zhvillua si qendër e tregtisë dhe e zejeve gjatë periudhës osmane dhe u restaurua në vitet 2010, duke u kthyer në një nga zonat më të vizituara të qytetit.",
+        "en": "The bazaar developed as a centre of trade and crafts during the Ottoman period and was restored in the 2010s, becoming one of the most visited areas of the city."
+      },
+      "interesting_fact": {
+        "sq": "Në zonën e Pazarit ndodhet Hani i Elbasanit, një nga hanet historike të ruajtura të Korçës.",
+        "en": "The Elbasan Inn (Hani i Elbasanit), one of Korçë's preserved historic inns, is located in the bazaar area."
+      },
+      "detection_radius": 90,
+      "activation_radius": 40,
+      "interaction_radius": 30,
+      "images": [
+        "images/monuments/pazari-vjeter.jpg"
+      ],
+      "historical_images": [],
+      "model_3d": null,
+      "audio": {
+        "sq": null,
+        "en": null
+      },
+      "related_personalities": [],
+      "related_events": [],
+      "quiz": {
+        "question": {
+          "sq": "Cili han historik ndodhet në zonën e Pazarit të Vjetër?",
+          "en": "Which historic inn is located in the Old Bazaar area?"
+        },
+        "options": {
+          "sq": [
+            "Hani i Elbasanit",
+            "Hani i Shkodrës",
+            "Hani i Vlorës",
+            "Hani i Durrësit"
+          ],
+          "en": [
+            "Elbasan Inn",
+            "Shkodër Inn",
+            "Vlorë Inn",
+            "Durrës Inn"
+          ]
+        },
+        "correct_index": 0
+      },
+      "xp_reward": 100,
+      "mission_ids": [
+        "zemra-e-korces",
+        "korca-e-dikurshme"
+      ],
+      "sources": [
+        {
+          "title": "Burim paraprak — kërkon verifikim nga Bashkia Korçë / IKTK"
+        },
+        {
+          "title": "OpenStreetMap way/1379171568 (© OpenStreetMap contributors, ODbL) — koordinatat",
+          "url": "https://www.openstreetmap.org/way/1379171568"
+        }
+      ],
+      "license": "Text: KORÇA 360 project (draft)",
+      "verification_status": "needs_verification",
+      "last_verified_at": null,
+      "photo": {
+        "src": "images/monuments/pazari-vjeter.jpg",
+        "author": "Armin (Flickr: octopuzz)",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Korca_Old_Bazaar.jpg",
+        "source": "Wikimedia Commons"
+      }
+    }
+  ]
+}
